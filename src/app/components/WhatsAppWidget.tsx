@@ -32,7 +32,7 @@ export default function WhatsAppWidget() {
     <div className="whatsapp-wrapper">
       {showTooltip && (
         <div className="whatsapp-tooltip">
-          <span>Chat with ADO Siddharth 💬</span>
+          <span>Chat with DO Siddharth 💬</span>
           <button className="close-tooltip" onClick={() => setShowTooltip(false)}>
             &times;
           </button>

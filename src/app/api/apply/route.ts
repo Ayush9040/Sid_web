@@ -131,7 +131,7 @@ export async function POST(request: Request) {
           
           <div class="footer">
             <p>This lead was generated from your Next.js LIC Agent Recruitment Portal.</p>
-            <p>&copy; 2026 LIC Agency Recruitment - ADO Siddharth Team</p>
+            <p>&copy; 2026 LIC Agency Recruitment - DO Siddharth Team</p>
           </div>
         </div>
       </body>

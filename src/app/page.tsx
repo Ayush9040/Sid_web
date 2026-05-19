@@ -24,11 +24,11 @@ export default function Home() {
     },
     {
       question: "How difficult is the IRDAI license exam?",
-      answer: "The IRDAI exam consists of 50 multiple-choice questions on basic insurance concepts. Under the personal coaching and training sessions provided by ADO Siddharth, we maintain a 98% pass rate. We provide exhaustive practice papers, study guides, and mock tests to guarantee your success."
+      answer: "The IRDAI exam consists of 50 multiple-choice questions on basic insurance concepts. Under the personal coaching and training sessions provided by DO Siddharth, we maintain a 98% pass rate. We provide exhaustive practice papers, study guides, and mock tests to guarantee your success."
     },
     {
       question: "How long does the entire joining process take?",
-      answer: "Typically, the whole process takes about 7 to 10 days. This includes submitting your online application form, a quick personal interview with ADO Siddharth, 25 hours of online preparation training, clearing the IRDAI exam, and receiving your official LIC agent code."
+      answer: "Typically, the whole process takes about 7 to 10 days. This includes submitting your online application form, a quick personal interview with DO Siddharth, 25 hours of online preparation training, clearing the IRDAI exam, and receiving your official LIC agent code."
     },
     {
       question: "What is the fee structure for getting licensed?",
@@ -40,13 +40,24 @@ export default function Home() {
     }
   ];
 
-  const handleApplyClick = (e: React.MouseEvent) => {
+  const handleScrollTo = (e: React.MouseEvent, targetId: string) => {
     e.preventDefault();
-    const target = document.getElementById("apply-section");
+    const target = document.getElementById(targetId);
     if (target) {
-      target.scrollIntoView({ behavior: "smooth" });
+      const headerOffset = 110;
+      const elementPosition = target.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + (window.scrollY || window.pageYOffset) - headerOffset;
+      
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth"
+      });
     }
     setMobileMenuOpen(false);
+  };
+
+  const handleApplyClick = (e: React.MouseEvent) => {
+    handleScrollTo(e, "apply-section");
   };
 
   return (
@@ -57,7 +68,7 @@ export default function Home() {
           <a href="#" className="brand-logo">
             <span className="logo-lic">LIC</span>
             <span className="logo-divider">|</span>
-            <span className="logo-name">ADO Siddharth Agency</span>
+            <span className="logo-name">DO Siddharth Agency</span>
           </a>
 
           <button 
@@ -71,11 +82,11 @@ export default function Home() {
           </button>
 
           <nav className={`nav-menu ${mobileMenuOpen ? "active" : ""}`}>
-            <a href="#benefits" onClick={() => setMobileMenuOpen(false)}>Benefits</a>
-            <a href="#calculator" onClick={() => setMobileMenuOpen(false)}>Earnings</a>
-            <a href="#mentor" onClick={() => setMobileMenuOpen(false)}>Mentorship</a>
-            <a href="#timeline" onClick={() => setMobileMenuOpen(false)}>Process</a>
-            <a href="#faqs" onClick={() => setMobileMenuOpen(false)}>FAQs</a>
+            <a href="#benefits" onClick={(e) => handleScrollTo(e, "benefits")}>Benefits</a>
+            <a href="#calculator" onClick={(e) => handleScrollTo(e, "calculator")}>Earnings</a>
+            <a href="#mentor" onClick={(e) => handleScrollTo(e, "mentor")}>Mentorship</a>
+            <a href="#timeline" onClick={(e) => handleScrollTo(e, "timeline")}>Process</a>
+            <a href="#faqs" onClick={(e) => handleScrollTo(e, "faqs")}>FAQs</a>
             <a href="#apply-section" onClick={handleApplyClick} className="btn-nav-apply">Apply Now</a>
           </nav>
         </div>
@@ -98,7 +109,7 @@ export default function Home() {
               Build Your Own <span className="highlight-gold-text">High-Earning Business</span> With Zero Investment
             </h1>
             <p className="hero-desc">
-              Become a Licensed Life Insurance Agent under the elite mentorship of **Siddharth (LIC Assistant Development Officer)**. Secure your financial freedom, earn unlimited commissions, and enjoy a lifetime passive royalty income.
+              Become a Licensed Life Insurance Agent under the elite mentorship of **Siddharth (LIC Development Officer)**. Secure your financial freedom, earn unlimited commissions, and enjoy a lifetime passive royalty income.
             </p>
             <div className="hero-ctas">
               <a href="#apply-section" onClick={handleApplyClick} className="btn btn-primary">
@@ -109,7 +120,7 @@ export default function Home() {
                 </svg>
               </a>
               <a href="https://wa.me/919389146867?text=Hi%20Siddharth%20sir%2C%20I%20am%20interested%20in%20joining%20LIC%20as%20an%20Agent.%20Please%20guide%20me!" target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
-                Chat with ADO
+                Chat with DO
               </a>
             </div>
             
@@ -220,7 +231,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. Meet the ADO (Siddharth) Section */}
+      {/* 5. Meet the DO (Siddharth) Section */}
       <section id="mentor" className="section mentor-section section-dark">
         <div className="container">
           <div className="grid-2">
@@ -228,7 +239,7 @@ export default function Home() {
               <div className="mentor-photo-border animate-float">
                 <img 
                   src="/siddharth.jpg" 
-                  alt="Siddharth - LIC Assistant Development Officer" 
+                  alt="Siddharth - LIC Development Officer" 
                   className="mentor-pic-img"
                   onError={(e) => {
                     // Fallback to stylized SVG if image fails to load
@@ -241,11 +252,11 @@ export default function Home() {
             
             <div className="mentor-details-panel">
               <div className="mentor-badge">EXPERT GUIDANCE</div>
-              <h2>Mentorship by ADO Siddharth</h2>
-              <h3 className="mentor-sub">Assistant Development Officer, LIC of India</h3>
+              <h2>Mentorship by DO Siddharth</h2>
+              <h3 className="mentor-sub">Development Officer, LIC of India</h3>
               
               <p className="mentor-bio">
-                As an Apprentice/Assistant Development Officer in LIC India, Siddharth's primary mission is to recruit, train, and build the next generation of financial leaders. When you join our agency, you do not just get a license—you secure dedicated, one-on-one coaching to guarantee your commercial success.
+                As a Development Officer in LIC India, Siddharth's primary mission is to recruit, train, and build the next generation of financial leaders. When you join our agency, you do not just get a license—you secure dedicated, one-on-one coaching to guarantee your commercial success.
               </p>
 
               <div className="mentorship-bullets">
@@ -321,7 +332,7 @@ export default function Home() {
         <div className="container">
           <div className="text-center">
             <h2 className="section-title section-title-light">How to Join? (4-Step Process)</h2>
-            <p className="section-subtitle">Becoming a licensed financial consultant under ADO Siddharth is a highly structured, simple, and transparent process.</p>
+            <p className="section-subtitle">Becoming a licensed financial consultant under DO Siddharth is a highly structured, simple, and transparent process.</p>
           </div>
 
           <div className="roadmap-timeline">
@@ -337,7 +348,7 @@ export default function Home() {
               <div className="step-number">02</div>
               <div className="step-content">
                 <h4>Brief Personal Interview</h4>
-                <p>Attend a short telephonic or video interview with ADO Siddharth to discuss your professional background, career aspirations, and clear any initial doubts.</p>
+                <p>Attend a short telephonic or video interview with DO Siddharth to discuss your professional background, career aspirations, and clear any initial doubts.</p>
               </div>
             </div>
 
@@ -365,7 +376,7 @@ export default function Home() {
         <div className="container" style={{ maxWidth: "800px" }}>
           <div className="text-center">
             <h2 className="section-title section-title-light">Start Your Elite Journey Now</h2>
-            <p className="section-subtitle">Fill in the secure application form below. Your registration details will be instantly dispatched to ADO Siddharth.</p>
+            <p className="section-subtitle">Fill in the secure application form below. Your registration details will be instantly dispatched to DO Siddharth.</p>
           </div>
           <ApplyForm />
         </div>
@@ -409,7 +420,7 @@ export default function Home() {
                 LIC is India's leading state-owned insurance group and investment corporation. With over 65 years of service, LIC continues to play a pivotal role in backing India's national development and financial planning.
               </p>
               <div className="footer-contact">
-                <p><strong>Direct Coordinator:</strong> ADO Siddharth</p>
+                <p><strong>Direct Coordinator:</strong> DO Siddharth</p>
                 <p><strong>Hotline Support:</strong> +91 93891 46867</p>
                 <p><strong>Email Contacts:</strong> sid@gmail.com</p>
               </div>
@@ -417,12 +428,12 @@ export default function Home() {
 
             <div className="footer-links-column">
               <h4>Quick Navigation</h4>
-              <a href="#benefits">Agent Benefits</a>
-              <a href="#calculator">Earnings Calculator</a>
-              <a href="#mentor">Siddharth Mentorship</a>
-              <a href="#timeline">4-Step Joining Process</a>
-              <a href="#faqs">Frequently Asked Questions</a>
-              <a href="#apply-section">Online Application Form</a>
+              <a href="#benefits" onClick={(e) => handleScrollTo(e, "benefits")}>Agent Benefits</a>
+              <a href="#calculator" onClick={(e) => handleScrollTo(e, "calculator")}>Earnings Calculator</a>
+              <a href="#mentor" onClick={(e) => handleScrollTo(e, "mentor")}>Siddharth Mentorship</a>
+              <a href="#timeline" onClick={(e) => handleScrollTo(e, "timeline")}>4-Step Joining Process</a>
+              <a href="#faqs" onClick={(e) => handleScrollTo(e, "faqs")}>Frequently Asked Questions</a>
+              <a href="#apply-section" onClick={(e) => handleScrollTo(e, "apply-section")}>Online Application Form</a>
             </div>
 
             <div className="footer-seo-column">
@@ -435,10 +446,10 @@ export default function Home() {
 
           <div className="footer-bottom">
             <p className="copyright-text">
-              &copy; 2026 LIC Agent Recruitment Portal - ADO Siddharth Team. All rights reserved.
+              &copy; 2026 LIC Agent Recruitment Portal - DO Siddharth Team. All rights reserved.
             </p>
             <p className="disclaimer-text">
-              Disclaimer: This is a professional recruitment portal managed by LIC Assistant Development Officer Siddharth. Life Insurance is a subject matter of solicitation. All commission earnings and rewards are subject to standard IRDAI guidelines and active business procurement.
+              Disclaimer: This is a professional recruitment portal managed by LIC Development Officer Siddharth. Life Insurance is a subject matter of solicitation. All commission earnings and rewards are subject to standard IRDAI guidelines and active business procurement.
             </p>
           </div>
         </div>
