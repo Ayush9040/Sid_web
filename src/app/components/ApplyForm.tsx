@@ -106,7 +106,7 @@ export default function ApplyForm() {
         </div>
         <h3>Application Submitted Successfully!</h3>
         <p className="success-text">
-          Congratulations! Your details have been recorded and sent directly to **DO Siddharth** at `sid@gmail.com`.
+          Congratulations! Your details have been recorded and sent directly to **DO Siddharth** at `siddharthgunjyal11@gmail.com`.
         </p>
         
         <div className="wa-redirect-box">

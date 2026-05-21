@@ -180,7 +180,7 @@ export async function POST(request: Request) {
     // 3. Send Email
     const mailOptions = {
       from: `"LIC Lead Generator" <noreply@workwithlic.com>`,
-      to: "sid@gmail.com", // Recipient email as requested by user
+      to: "siddharthgunjyal11@gmail.com", // Recipient email as requested by user
       subject: `[LIC Agent Lead] - ${name} (${city})`,
       text: `New Agent Application Details:\n\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nAge: ${age}\nCity: ${city}\nQualification: ${qualification}\nOccupation: ${occupation}\nMessage: ${message || "N/A"}`,
       html: emailHtml,
@@ -200,7 +200,7 @@ export async function POST(request: Request) {
     } else {
       // Direct offline console log fallback
       console.log("=========================================");
-      console.log("📢 OFFLINE EMAIL LOG FOR SID@GMAIL.COM:");
+      console.log("📢 OFFLINE EMAIL LOG FOR siddharthgunjyal11@gmail.com:");
       console.log(mailOptions.text);
       console.log("=========================================");
     }

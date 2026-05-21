@@ -20,20 +20,18 @@ export default function Home() {
     },
     {
       question: "Can I do this job part-time or along with my studies/current job?",
-      answer: "Yes, absolutely! LIC agency offers completely flexible working hours. It is an excellent fit for college students, housewives, salaried employees looking for a second source of income, or retired individuals who want to work at their own pace."
+      answer: "Yes absolutely! LIC agency offers completely flexible working hours. It is an excellent fit for college students, housewives, salaried employees looking for a second source of income or retired individuals who want to work at their own pace."
     },
     {
       question: "How difficult is the IRDAI license exam?",
-      answer: "The IRDAI exam consists of 50 multiple-choice questions on basic insurance concepts. Under the personal coaching and training sessions provided by DO Siddharth, we maintain a 98% pass rate. We provide exhaustive practice papers, study guides, and mock tests to guarantee your success."
+      answer: "The IRDAI exam consists of 50 multiple-choice questions on basic insurance concepts. Under the personal coaching and training sessions provided by DO Siddharth we maintain a 98% pass rate. We provide exhaustive practice papers, study guides and mock tests to guarantee your success."
     },
     {
       question: "How long does the entire joining process take?",
-      answer: "Typically, the whole process takes about 7 to 10 days. This includes submitting your online application form, a quick personal interview with DO Siddharth, 25 hours of online preparation training, clearing the IRDAI exam, and receiving your official LIC agent code."
+      answer: "Typically the whole process takes about 7 to 10 days. This includes submitting your online application form, a quick personal interview with DO Siddharth, 25 hours of online preparation training, clearing the IRDAI exam and receiving your official LIC agent code."
     },
-    {
-      question: "What is the fee structure for getting licensed?",
-      answer: "The registration fee is extremely nominal. There is a registration fee of ₹150, training cost of ₹150, and IRDAI online exam fee of ₹502 (paid directly to the exam portal). Total initial setup cost is less than ₹1,000, and there are no hidden capital requirements."
-    },
+    
+    
     {
       question: "How is the commission calculated? Do I get a fixed salary?",
       answer: "LIC agents operate as professional consultants and do not get a fixed base salary. Instead, they earn high commissions. You receive up to 35% of the premium collected in the first year, plus a lifetime renewal commission of 5% every time the client pays their subsequent yearly premium. Active agents earn significantly more than typical corporate salaried professionals!"
@@ -66,9 +64,7 @@ export default function Home() {
       <header className="main-header glass-card">
         <div className="header-container">
           <a href="#" className="brand-logo">
-            <span className="logo-lic">LIC</span>
-            <span className="logo-divider">|</span>
-            <span className="logo-name">DO Siddharth Agency</span>
+            <span className="logo-name">LifePlus Careers</span>
           </a>
 
           <button 
@@ -109,7 +105,7 @@ export default function Home() {
               Build Your Own <span className="highlight-gold-text">High-Earning Business</span> With Zero Investment
             </h1>
             <p className="hero-desc">
-              Become a Licensed Life Insurance Agent under the elite mentorship of **Siddharth (LIC Development Officer)**. Secure your financial freedom, earn unlimited commissions, and enjoy a lifetime passive royalty income.
+              Become a Licensed Life Insurance Agent under the elite mentorship of **Siddharth (LIC Development Officer)**. Secure your financial freedom and enjoy unlimited commissions and a lifetime passive royalty income.
             </p>
             <div className="hero-ctas">
               <a href="#apply-section" onClick={handleApplyClick} className="btn btn-primary">
@@ -120,7 +116,7 @@ export default function Home() {
                 </svg>
               </a>
               <a href="https://wa.me/919389146867?text=Hi%20Siddharth%20sir%2C%20I%20am%20interested%20in%20joining%20LIC%20as%20an%20Agent.%20Please%20guide%20me!" target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
-                Chat with DO
+                Chat with Mentor
               </a>
             </div>
             
@@ -256,7 +252,7 @@ export default function Home() {
               <h3 className="mentor-sub">Development Officer, LIC of India</h3>
               
               <p className="mentor-bio">
-                As a Development Officer in LIC India, Siddharth's primary mission is to recruit, train, and build the next generation of financial leaders. When you join our agency, you do not just get a license—you secure dedicated, one-on-one coaching to guarantee your commercial success.
+                As a Development Officer in LIC India, Siddharth's primary mission is to recruit, train and build the next generation of financial leaders. When you join our agency you do not just get a license—you secure dedicated one-on-one coaching to guarantee your commercial success.
               </p>
 
               <div className="mentorship-bullets">
@@ -420,9 +416,9 @@ export default function Home() {
                 LIC is India's leading state-owned insurance group and investment corporation. With over 65 years of service, LIC continues to play a pivotal role in backing India's national development and financial planning.
               </p>
               <div className="footer-contact">
-                <p><strong>Direct Coordinator:</strong> DO Siddharth</p>
+                <p> Siddharth Gunjyal — Development Officer</p>
                 <p><strong>Hotline Support:</strong> +91 93891 46867</p>
-                <p><strong>Email Contacts:</strong> sid@gmail.com</p>
+                <p><strong>Email Contacts:</strong> siddharthgunjyal11@gmail.com</p>
               </div>
             </div>
 
@@ -513,28 +509,23 @@ export default function Home() {
         }
 
         .brand-logo {
-          display: flex;
+          display: inline-flex;
           align-items: center;
-          gap: 6px;
+          gap: 0.5rem;
           font-weight: 800;
-          font-size: 1.15rem;
+          font-size: 1.28rem;
           font-family: var(--font-heading);
-          color: var(--white);
-        }
-
-        .logo-lic {
-          color: var(--gold-light);
-          letter-spacing: 0.5px;
-        }
-
-        .logo-divider {
-          color: rgba(255, 255, 255, 0.3);
+          background: linear-gradient(120deg, #f6d46d 30%, #ffffff 55%, #f8e3b3 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          text-shadow: 0 0 18px rgba(255, 215, 125, 0.18);
         }
 
         .logo-name {
-          font-size: 0.95rem;
-          font-weight: 600;
-          color: var(--slate-100);
+          font-size: 1rem;
+          font-weight: 700;
+          letter-spacing: 0.02em;
+          color: inherit;
         }
 
         .nav-menu {

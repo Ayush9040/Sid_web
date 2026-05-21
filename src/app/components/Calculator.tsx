@@ -17,6 +17,10 @@ export default function Calculator() {
   const firstYearCommission = Math.round(yearlyNewPremium * firstYearRate);
   const firstYearBonus = Math.round(yearlyNewPremium * bonusRate);
   const totalFirstYearEarnings = firstYearCommission + firstYearBonus;
+  // Per-policy breakdown (useful for quick sanity checks)
+  const perPolicyCommission = Math.round(premium * firstYearRate);
+  const perPolicyBonus = Math.round(premium * bonusRate);
+  const perPolicyTotal = perPolicyCommission + perPolicyBonus;
   
   // Compounded 5-Year Income Projection (Assuming agent sells the same volume every year)
   // Year 1: New Biz Commission
@@ -94,6 +98,16 @@ export default function Calculator() {
           </span>
           <span className="result-breakdown">
             (Basic: {formatCurrency(firstYearCommission)} + Bonus: {formatCurrency(firstYearBonus)})
+          </span>
+        </div>
+
+        <div className="result-box">
+          <span className="result-title">Per-Policy Commission (Yearly)</span>
+          <span className="result-amount">
+            {formatCurrency(perPolicyTotal)}
+          </span>
+          <span className="result-breakdown">
+            (Basic: {formatCurrency(perPolicyCommission)} + Bonus: {formatCurrency(perPolicyBonus)})
           </span>
         </div>
 
@@ -245,7 +259,7 @@ export default function Calculator() {
 
         .results-grid {
           display: grid;
-          grid-template-columns: 1.2fr 1fr 1fr;
+          grid-template-columns: 1.2fr 1fr 1fr 1fr;
           gap: 1.25rem;
           margin-bottom: 2.5rem;
         }

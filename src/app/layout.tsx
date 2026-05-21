@@ -16,28 +16,28 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Become a LIC Agent | Elite Mentorship by DO Siddharth",
-  description: "Join LIC of India as an agent under the expert guidance of Development Officer Siddharth. Earn unlimited commission, lifetime passive income, flexible hours, and global rewards. Start your prestigious career today!",
+  title: "LifePlus Careers | LIC Agent Recruitment",
+  description: "Join LifePlus Careers to become an LIC agent under expert mentorship. Earn unlimited commission, lifetime passive income, flexible hours, and global rewards.",
   keywords: [
+    "LifePlus Careers",
     "Become LIC Agent",
     "Join LIC India",
     "LIC Agent Career",
     "LIC recruitment 2026",
-    "Siddharth DO LIC",
     "Insurance Agent Job",
     "Passive Income Career",
     "LIC Recruitment Online",
     "IRDAI Exam Prep",
     "LIC agent benefits"
   ],
-  authors: [{ name: "Siddharth", url: "https://workwithlic.com" }],
+  authors: [{ name: "LifePlus Careers", url: "https://workwithlic.com" }],
   viewport: "width=device-width, initial-scale=1.0",
   robots: "index, follow",
   openGraph: {
-    title: "Become a LIC Agent | Elite Mentorship by DO Siddharth",
-    description: "Start a high-earning career with LIC of India. Enjoy unlimited commissions, flexible timings, and direct mentorship by DO Siddharth. Apply today!",
+    title: "LifePlus Careers | LIC Agent Recruitment",
+    description: "Start a high-earning career with LIC of India through LifePlus Careers. Enjoy unlimited commissions, flexible timings, and expert mentorship.",
     url: "https://workwithlic.com",
-    siteName: "LIC Agent Recruitment - Siddharth",
+    siteName: "LifePlus Careers - LIC Agent Recruitment",
     images: [
       {
         url: "/siddharth.jpg",

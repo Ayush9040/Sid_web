@@ -24,7 +24,7 @@ export default function WhatsAppWidget() {
 
   const whatsappNumber = "919389146867";
   const defaultMessage = encodeURIComponent(
-    "Hi Siddharth sir, I visited your recruitment portal and want to join your team as an LIC Agent. Please guide me on the registration process!"
+    "Hi Mentor, I visited your recruitment portal and want to join your team as an LIC Agent. Please guide me on the registration process!"
   );
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${defaultMessage}`;
 
@@ -32,7 +32,7 @@ export default function WhatsAppWidget() {
     <div className="whatsapp-wrapper">
       {showTooltip && (
         <div className="whatsapp-tooltip">
-          <span>Chat with DO Siddharth 💬</span>
+          <span>Chat with Mentor 💬</span>
           <button className="close-tooltip" onClick={() => setShowTooltip(false)}>
             &times;
           </button>
